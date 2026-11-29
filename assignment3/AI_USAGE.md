@@ -33,9 +33,9 @@ At Member 2's request, Codex updated `../assignment3.html` against handbook
 Section 2.2 and the revised Assignment 3 report. Verification compared the
 webpage's metrics and compute figures against the five saved M3 runs and
 checked local anchors, images, and paths for the report, slides, and
-checkpoint instructions. The report and slides target the planned GitHub tag
-`a3-m3-final-submission-2026-11-28`. The group confirmed that its YouTube
-presentation link is pending. Student review and final verification remain
+checkpoint instructions. The report and slides target the GitHub tag
+`a3-m3-final-submission-2026-11-28`. At the time of that review, the group had
+not yet supplied its YouTube link. Student review and final verification remain
 to be recorded.
 
 The member then asked Codex to compare the webpage with `assignment2.html`.
@@ -44,6 +44,13 @@ training curves, per-class results, error analysis, and checkpoint provenance
 from the Assignment 3 report. It checked the new tables against saved M3
 artifacts and verified local anchors, chart paths, and the five tagged
 deliverable URLs.
+
+On 29 November 2026, Tran Manh Thang asked Codex to add the group's YouTube
+link and check the landing page against the handbook. Codex added the video to
+the Assignment 3 deliverables and updated the landing page with member roles
+from the assignment pages and task allocation, plus an Assignment 3 AI use
+summary. Verification used handbook Sections 2.1–2.3 and 5.1, the assignment
+pages, the task allocation, and YouTube's metadata for the supplied link.
 
 ## Proposal preparation - 9 November 2026
 
