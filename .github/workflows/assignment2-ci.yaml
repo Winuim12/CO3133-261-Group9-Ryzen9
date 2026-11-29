@@ -20,7 +20,7 @@ permissions:
 jobs:
   assignment2-tests:
     name: assignment2-tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     defaults:
       run:
